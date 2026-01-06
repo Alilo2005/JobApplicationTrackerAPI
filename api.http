@@ -1,0 +1,27 @@
+### Create a new Application
+POST http://localhost:3000/applications
+Content-Type: application/json
+
+{
+  "companyName": "Google",
+  "position": "Frontend Dev",
+  "status": "applied",
+  "dateApplied": "2024-02-20"
+}
+
+### Get all Applications
+GET http://localhost:3000/applications
+
+### Get one Application
+GET http://localhost:3000/applications/1
+
+### Update status
+PATCH http://localhost:3000/applications/1
+Content-Type: application/json
+
+{
+  "status": "interviewing"
+}
+
+### Delete an Application
+DELETE http://localhost:3000/applications/1
