@@ -3,7 +3,7 @@ POST http://localhost:3000/applications
 Content-Type: application/json
 
 {
-  "companyName": "Google",
+  "companyName": "AlphaTech",
   "position": "Frontend Dev",
   "status": "applied",
   "dateApplied": "2024-02-20"
